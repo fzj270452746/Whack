@@ -1,0 +1,572 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		2874D2DE2ED2E6B70076A641 /* Coiynumao.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2874D2DD2ED2E6B70076A641 /* Coiynumao.xcframework */; };
+		AA00000000000000000000A1 /* BaseViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB00000000000000000000A1 /* BaseViewController.swift */; };
+		AA00000000000000000000A2 /* UIView+Animations.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB00000000000000000000A2 /* UIView+Animations.swift */; };
+		AA00000000000000000000A3 /* GameScorePersistence.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB00000000000000000000A3 /* GameScorePersistence.swift */; };
+		AA00000000000000000000A4 /* MainMenuViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB00000000000000000000A4 /* MainMenuViewController.swift */; };
+		AA00000000000000000000A5 /* MainMenuViewController+Actions.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB00000000000000000000A5 /* MainMenuViewController+Actions.swift */; };
+		AA00000000000000000000A6 /* ModeSelectorViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB00000000000000000000A6 /* ModeSelectorViewController.swift */; };
+		AA00000000000000000000A7 /* TargetSelectorViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB00000000000000000000A7 /* TargetSelectorViewController.swift */; };
+		AA00000000000000000000A8 /* WhackGameplayViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB00000000000000000000A8 /* WhackGameplayViewController.swift */; };
+		AA00000000000000000000A9 /* WhackGameplayViewController+Timer.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB00000000000000000000A9 /* WhackGameplayViewController+Timer.swift */; };
+		AA00000000000000000000B1 /* WhackSlotView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB00000000000000000000B1 /* WhackSlotView.swift */; };
+		AA00000000000000000000B2 /* GameRecordsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB00000000000000000000B2 /* GameRecordsViewController.swift */; };
+		AA00000000000000000000B3 /* GameRecordsViewController+TableView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB00000000000000000000B3 /* GameRecordsViewController+TableView.swift */; };
+		AA00000000000000000000B4 /* InstructionsViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB00000000000000000000B4 /* InstructionsViewController.swift */; };
+		D15E0AC6EA7FAAEDECC94A42 /* Pods_Whack.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 1A2AEFBE0A2D1D8B6A4C94FE /* Pods_Whack.framework */; };
+		FE69A61E2ECB712600B0E7D1 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE69A6122ECB712600B0E7D1 /* AppDelegate.swift */; };
+		FE69A61F2ECB712600B0E7D1 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE69A6192ECB712600B0E7D1 /* SceneDelegate.swift */; };
+		FE69A6212ECB712600B0E7D1 /* Whack.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = FE69A61B2ECB712600B0E7D1 /* Whack.xcdatamodeld */; };
+		FE69A6222ECB712600B0E7D1 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FE69A6132ECB712600B0E7D1 /* Assets.xcassets */; };
+		FE69A6242ECB712600B0E7D1 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = FE69A6162ECB712600B0E7D1 /* LaunchScreen.storyboard */; };
+		FE69A6252ECB712600B0E7D1 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = FE69A6182ECB712600B0E7D1 /* Main.storyboard */; };
+		FE69A6272ECB713000B0E7D1 /* WhackModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE69A6262ECB713000B0E7D1 /* WhackModel.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		07C330EE331E653B007349E3 /* Pods-Whack.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Whack.release.xcconfig"; path = "Target Support Files/Pods-Whack/Pods-Whack.release.xcconfig"; sourceTree = "<group>"; };
+		1A2AEFBE0A2D1D8B6A4C94FE /* Pods_Whack.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Whack.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		207A69CE5F51D2C4907DBCA3 /* Pods-Whack.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Whack.debug.xcconfig"; path = "Target Support Files/Pods-Whack/Pods-Whack.debug.xcconfig"; sourceTree = "<group>"; };
+		2874D2DD2ED2E6B70076A641 /* Coiynumao.xcframework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcframework; path = Coiynumao.xcframework; sourceTree = "<group>"; };
+		BB00000000000000000000A1 /* BaseViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BaseViewController.swift; sourceTree = "<group>"; };
+		BB00000000000000000000A2 /* UIView+Animations.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIView+Animations.swift"; sourceTree = "<group>"; };
+		BB00000000000000000000A3 /* GameScorePersistence.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameScorePersistence.swift; sourceTree = "<group>"; };
+		BB00000000000000000000A4 /* MainMenuViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainMenuViewController.swift; sourceTree = "<group>"; };
+		BB00000000000000000000A5 /* MainMenuViewController+Actions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "MainMenuViewController+Actions.swift"; sourceTree = "<group>"; };
+		BB00000000000000000000A6 /* ModeSelectorViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ModeSelectorViewController.swift; sourceTree = "<group>"; };
+		BB00000000000000000000A7 /* TargetSelectorViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TargetSelectorViewController.swift; sourceTree = "<group>"; };
+		BB00000000000000000000A8 /* WhackGameplayViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WhackGameplayViewController.swift; sourceTree = "<group>"; };
+		BB00000000000000000000A9 /* WhackGameplayViewController+Timer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "WhackGameplayViewController+Timer.swift"; sourceTree = "<group>"; };
+		BB00000000000000000000B1 /* WhackSlotView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WhackSlotView.swift; sourceTree = "<group>"; };
+		BB00000000000000000000B2 /* GameRecordsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameRecordsViewController.swift; sourceTree = "<group>"; };
+		BB00000000000000000000B3 /* GameRecordsViewController+TableView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "GameRecordsViewController+TableView.swift"; sourceTree = "<group>"; };
+		BB00000000000000000000B4 /* InstructionsViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InstructionsViewController.swift; sourceTree = "<group>"; };
+		FE69A5F72ECB710E00B0E7D1 /* Whack.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Whack.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FE69A6122ECB712600B0E7D1 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		FE69A6132ECB712600B0E7D1 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		FE69A6142ECB712600B0E7D1 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		FE69A6152ECB712600B0E7D1 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		FE69A6172ECB712600B0E7D1 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		FE69A6192ECB712600B0E7D1 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		FE69A61D2ECB712600B0E7D1 /* Whack.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = Whack.xcdatamodel; sourceTree = "<group>"; };
+		FE69A6262ECB713000B0E7D1 /* WhackModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WhackModel.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		FE69A5F42ECB710E00B0E7D1 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2874D2DE2ED2E6B70076A641 /* Coiynumao.xcframework in Frameworks */,
+				D15E0AC6EA7FAAEDECC94A42 /* Pods_Whack.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		19F3FE8F88891C6A12EDF8E8 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				1A2AEFBE0A2D1D8B6A4C94FE /* Pods_Whack.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		242B2F7E9BF5129CB799A15B /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				207A69CE5F51D2C4907DBCA3 /* Pods-Whack.debug.xcconfig */,
+				07C330EE331E653B007349E3 /* Pods-Whack.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		FE69A5EE2ECB710E00B0E7D1 = {
+			isa = PBXGroup;
+			children = (
+				FE69A61C2ECB712600B0E7D1 /* Whack */,
+				FE69A5F82ECB710E00B0E7D1 /* Products */,
+				242B2F7E9BF5129CB799A15B /* Pods */,
+				19F3FE8F88891C6A12EDF8E8 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		FE69A5F82ECB710E00B0E7D1 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				FE69A5F72ECB710E00B0E7D1 /* Whack.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		FE69A61C2ECB712600B0E7D1 /* Whack */ = {
+			isa = PBXGroup;
+			children = (
+				FE69A6A32ECCAAC200B0E7D1 /* Model */,
+				FE69A6A12ECCAABE00B0E7D1 /* WhackGame */,
+				FE69A6A22ECCAAC100B0E7D1 /* GameRecord */,
+				FE69A6122ECB712600B0E7D1 /* AppDelegate.swift */,
+				2874D2DD2ED2E6B70076A641 /* Coiynumao.xcframework */,
+				FE69A6192ECB712600B0E7D1 /* SceneDelegate.swift */,
+				FE69A6A52ECCAAC300B0E7D1 /* ViewAni */,
+				FE69A6A42ECCAAC200B0E7D1 /* MainMenu */,
+				FE69A6132ECB712600B0E7D1 /* Assets.xcassets */,
+				FE69A6142ECB712600B0E7D1 /* Info.plist */,
+				FE69A6162ECB712600B0E7D1 /* LaunchScreen.storyboard */,
+				FE69A6182ECB712600B0E7D1 /* Main.storyboard */,
+				FE69A61B2ECB712600B0E7D1 /* Whack.xcdatamodeld */,
+			);
+			path = Whack;
+			sourceTree = "<group>";
+		};
+		FE69A6A12ECCAABE00B0E7D1 /* WhackGame */ = {
+			isa = PBXGroup;
+			children = (
+				BB00000000000000000000A8 /* WhackGameplayViewController.swift */,
+				BB00000000000000000000A9 /* WhackGameplayViewController+Timer.swift */,
+				BB00000000000000000000B1 /* WhackSlotView.swift */,
+			);
+			path = WhackGame;
+			sourceTree = "<group>";
+		};
+		FE69A6A22ECCAAC100B0E7D1 /* GameRecord */ = {
+			isa = PBXGroup;
+			children = (
+				BB00000000000000000000B2 /* GameRecordsViewController.swift */,
+				BB00000000000000000000B3 /* GameRecordsViewController+TableView.swift */,
+				BB00000000000000000000B4 /* InstructionsViewController.swift */,
+			);
+			path = GameRecord;
+			sourceTree = "<group>";
+		};
+		FE69A6A32ECCAAC200B0E7D1 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				BB00000000000000000000A6 /* ModeSelectorViewController.swift */,
+				FE69A6262ECB713000B0E7D1 /* WhackModel.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		FE69A6A42ECCAAC200B0E7D1 /* MainMenu */ = {
+			isa = PBXGroup;
+			children = (
+				BB00000000000000000000A4 /* MainMenuViewController.swift */,
+				BB00000000000000000000A5 /* MainMenuViewController+Actions.swift */,
+			);
+			path = MainMenu;
+			sourceTree = "<group>";
+		};
+		FE69A6A52ECCAAC300B0E7D1 /* ViewAni */ = {
+			isa = PBXGroup;
+			children = (
+				BB00000000000000000000A2 /* UIView+Animations.swift */,
+				BB00000000000000000000A3 /* GameScorePersistence.swift */,
+				BB00000000000000000000A7 /* TargetSelectorViewController.swift */,
+				BB00000000000000000000A1 /* BaseViewController.swift */,
+			);
+			path = ViewAni;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		FE69A5F62ECB710E00B0E7D1 /* Whack */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = FE69A60D2ECB711000B0E7D1 /* Build configuration list for PBXNativeTarget "Whack" */;
+			buildPhases = (
+				6F873430706486A0C181E396 /* [CP] Check Pods Manifest.lock */,
+				FE69A5F32ECB710E00B0E7D1 /* Sources */,
+				FE69A5F42ECB710E00B0E7D1 /* Frameworks */,
+				FE69A5F52ECB710E00B0E7D1 /* Resources */,
+				D0A444F3F13ED9AD5E23C7B8 /* [CP] Embed Pods Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Whack;
+			productName = Whack;
+			productReference = FE69A5F72ECB710E00B0E7D1 /* Whack.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		FE69A5EF2ECB710E00B0E7D1 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1630;
+				LastUpgradeCheck = 1630;
+				TargetAttributes = {
+					FE69A5F62ECB710E00B0E7D1 = {
+						CreatedOnToolsVersion = 16.3;
+					};
+				};
+			};
+			buildConfigurationList = FE69A5F22ECB710E00B0E7D1 /* Build configuration list for PBXProject "Whack" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = FE69A5EE2ECB710E00B0E7D1;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = FE69A5F82ECB710E00B0E7D1 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FE69A5F62ECB710E00B0E7D1 /* Whack */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		FE69A5F52ECB710E00B0E7D1 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FE69A6222ECB712600B0E7D1 /* Assets.xcassets in Resources */,
+				FE69A6242ECB712600B0E7D1 /* LaunchScreen.storyboard in Resources */,
+				FE69A6252ECB712600B0E7D1 /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		6F873430706486A0C181E396 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-Whack-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		D0A444F3F13ED9AD5E23C7B8 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Whack/Pods-Whack-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Whack/Pods-Whack-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Whack/Pods-Whack-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		FE69A5F32ECB710E00B0E7D1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FE69A61E2ECB712600B0E7D1 /* AppDelegate.swift in Sources */,
+				FE69A61F2ECB712600B0E7D1 /* SceneDelegate.swift in Sources */,
+				FE69A6212ECB712600B0E7D1 /* Whack.xcdatamodeld in Sources */,
+				FE69A6272ECB713000B0E7D1 /* WhackModel.swift in Sources */,
+				AA00000000000000000000A1 /* BaseViewController.swift in Sources */,
+				AA00000000000000000000A2 /* UIView+Animations.swift in Sources */,
+				AA00000000000000000000A3 /* GameScorePersistence.swift in Sources */,
+				AA00000000000000000000A4 /* MainMenuViewController.swift in Sources */,
+				AA00000000000000000000A5 /* MainMenuViewController+Actions.swift in Sources */,
+				AA00000000000000000000A6 /* ModeSelectorViewController.swift in Sources */,
+				AA00000000000000000000A7 /* TargetSelectorViewController.swift in Sources */,
+				AA00000000000000000000A8 /* WhackGameplayViewController.swift in Sources */,
+				AA00000000000000000000A9 /* WhackGameplayViewController+Timer.swift in Sources */,
+				AA00000000000000000000B1 /* WhackSlotView.swift in Sources */,
+				AA00000000000000000000B2 /* GameRecordsViewController.swift in Sources */,
+				AA00000000000000000000B3 /* GameRecordsViewController+TableView.swift in Sources */,
+				AA00000000000000000000B4 /* InstructionsViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		FE69A6162ECB712600B0E7D1 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				FE69A6152ECB712600B0E7D1 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		FE69A6182ECB712600B0E7D1 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				FE69A6172ECB712600B0E7D1 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		FE69A60E2ECB711000B0E7D1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 207A69CE5F51D2C4907DBCA3 /* Pods-Whack.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEPLOYMENT_POSTPROCESSING = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Whack/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Mahjong Whack";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Whack.Hagd;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		FE69A60F2ECB711000B0E7D1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 07C330EE331E653B007349E3 /* Pods-Whack.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEPLOYMENT_POSTPROCESSING = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Whack/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Mahjong Whack";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.Whack.Hagd;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		FE69A6102ECB711000B0E7D1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		FE69A6112ECB711000B0E7D1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		FE69A5F22ECB710E00B0E7D1 /* Build configuration list for PBXProject "Whack" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FE69A6102ECB711000B0E7D1 /* Debug */,
+				FE69A6112ECB711000B0E7D1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		FE69A60D2ECB711000B0E7D1 /* Build configuration list for PBXNativeTarget "Whack" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				FE69A60E2ECB711000B0E7D1 /* Debug */,
+				FE69A60F2ECB711000B0E7D1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		FE69A61B2ECB712600B0E7D1 /* Whack.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				FE69A61D2ECB712600B0E7D1 /* Whack.xcdatamodel */,
+			);
+			currentVersion = FE69A61D2ECB712600B0E7D1 /* Whack.xcdatamodel */;
+			path = Whack.xcdatamodeld;
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
+	};
+	rootObject = FE69A5EF2ECB710E00B0E7D1 /* Project object */;
+}
